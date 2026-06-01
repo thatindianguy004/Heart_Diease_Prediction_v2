@@ -1,0 +1,6 @@
+feature,display_feature,contribution,abs_contribution
+thal_3.0,Thalassemia,0.13823085944350552,0.13823085944350552
+ca_0.0,Number of major vessels,0.1261672192173122,0.1261672192173122
+cp_4.0,Chest pain type,0.12360421484918958,0.12360421484918958
+exang_0.0,Exercise-induced angina,0.054595341796908,0.054595341796908
+slope_1.0,Slope of peak exercise ST segment,0.05107908082886083,0.05107908082886083

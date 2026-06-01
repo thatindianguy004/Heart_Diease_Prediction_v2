@@ -1,0 +1,29 @@
+feature,importance,display_feature
+thal_3.0,0.13823085944350552,Thalassemia
+thal_7.0,0.1324030804684386,Thalassemia
+ca_0.0,0.1261672192173122,Number of major vessels
+cp_4.0,0.12360421484918958,Chest pain type
+exang_1.0,0.059851598864964266,Exercise-induced angina
+exang_0.0,0.054595341796908,Exercise-induced angina
+slope_1.0,0.05107908082886083,Slope of peak exercise ST segment
+slope_2.0,0.03981820776003472,Slope of peak exercise ST segment
+sex_1.0,0.03300488513097823,Sex
+sex_0.0,0.03271351914432482,Sex
+ca_1.0,0.024510059877050742,Number of major vessels
+cp_3.0,0.023275914907116935,Chest pain type
+thalach,0.018833221330864368,Maximum heart rate achieved
+oldpeak,0.016330864768647833,ST depression (oldpeak)
+age,0.014728377828763283,Age
+restecg_2.0,0.014403375466459919,Resting ECG
+restecg_0.0,0.012839856969271833,Resting ECG
+cp_2.0,0.012674408977916694,Chest pain type
+cp_1.0,0.012324272460025461,Chest pain type
+ca_2.0,0.011139073533204358,Number of major vessels
+ca_3.0,0.010710613950249524,Number of major vessels
+trestbps,0.008516849402900324,Resting blood pressure
+chol,0.007997766437648926,Serum cholesterol
+fbs_0.0,0.007144975895402794,Fasting blood sugar > 120 mg/dl
+fbs_1.0,0.006106294964049024,Fasting blood sugar > 120 mg/dl
+slope_3.0,0.003930187575812555,Slope of peak exercise ST segment
+thal_6.0,0.0030658781500988914,Thalassemia
+restecg_1.0,0.0,Resting ECG
